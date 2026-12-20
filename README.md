@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36617282/README.md)[Uploading README# Rust Soundboard
+[README.md](https://github.com/user-attachments/files/36617282/README.md)# Rust Soundboard
 
 A fast, simple desktop soundboard for Windows, written in Rust. Load your own sound clips onto
 colour-coded pads, trigger them with the mouse or a hotkey, layer several at once, and send them to
